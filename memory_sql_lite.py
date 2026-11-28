@@ -3,6 +3,10 @@ usar sqlite para salvar o estado do agente, para que ele possa lembrar de conver
 - O SqliteSaver é uma ferramenta que permite salvar o estado do agente em um banco de dados SQLite, permitindo que o agente persista os dados de conversa
 - A persistência é útil para agentes que precisam lembrar de informações entre sessões, como histórico de conversas, preferências do usuário ou qualquer outro dado relevante de contexto.
 - Guardando e atualizando o 'State' 
+
+API recomendada atualmente (LangChain 1.x / LangGraph 1.x)
+Projeto novo, usar a API atual, porque o create_react_agent foi deprecated e substituído pelo create_agent do LangChain. 
+Ele continua utilizando LangGraph internamente.
 '''
 from typing import Annotated, TypedDict
 from langchain_core.messages import BaseMessage, HumanMessage
