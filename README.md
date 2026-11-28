@@ -1,4 +1,4 @@
-#Gerenciamento de memória no LangGraph
+# Gerenciamento de memória no LangGraph
 
 Componente importante de todo agente: a memória. 
 Porque ela dá o contexto necessário pra um agente ser mais robusto e confiável. 
