@@ -9,12 +9,12 @@ Projeto novo, usar a API atual, porque o create_react_agent foi deprecated e sub
 Ele continua utilizando LangGraph internamente.
 '''
 from typing import Annotated, TypedDict
+
 from langchain_core.messages import BaseMessage, HumanMessage
 from langchain_ollama import ChatOllama
 from langgraph.checkpoint.sqlite import SqliteSaver
 from langgraph.graph import END, START, StateGraph
 from langgraph.graph.message import add_messages
-
 
 '''
 Ao definir o “State” para sistemas agenticos mais complicados e robustos, é uma boa ideia usar funções redutoras ou simplesmente “reducers”. 
