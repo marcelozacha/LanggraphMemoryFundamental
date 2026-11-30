@@ -1,4 +1,5 @@
-#Langgraph
+# Langgraph framework e memória
+
 Framework de construção de agentes de IA, que fazem inferência e tomam decisões, utilizando arquitetura de grafos, permitindo modelar fluxo adiante, retroceder, decidir, ramificar e loops de raciocínio e reflexão.
 
 É o modo estratégico com:
@@ -20,7 +21,8 @@ Porque ela dá o contexto necessário pra um agente ser mais robusto e confiáve
 
 Existem diferentes maneiras de gerenciar a memória nos nossos agentes.
 
-#Armazenamento externo de pontos de verificação
+# Armazenamento externo de pontos de verificação
+
 O state é o elemento mais importante no LangGraph e, claro, tem várias maneiras de guardar o estado fora da memória como arquivos por exemplo.
 Alguns dos dispositivos de armazenamento externo mais populares são:
 - SQLite
